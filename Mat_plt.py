@@ -1,13 +1,3 @@
-Você tem dados de 3 escolas que enviaram alunos para um concurso de dança. A cada mês, o número de alunos inscritos muda.
-
-Exemplo dos dados:
-
-Eixos X = Meses: Janeiro, Fevereiro, Março, Abril, Maio.
-
-Eixo Y = Número de alunos inscritos.
-
-Três escolas: Escola A, Escola B, Escola C.
-
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -45,4 +35,5 @@ ax.legend(loc='upper left')
 # Exibe o gráfico
 plt.title('Inscrições no Concurso de Dança por Escola')
 plt.show()
+
 
